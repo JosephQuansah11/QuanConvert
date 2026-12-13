@@ -1,0 +1,8 @@
+{
+  "name": "SonikFrame",
+  "description": "Batch audio converter (MP3, WAV, FLAC) with tag editing and image studio (WebP, AVIF) with precision crop and background removal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
